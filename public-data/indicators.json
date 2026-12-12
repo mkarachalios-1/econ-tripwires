@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-11T18:07:43Z",
-  "start_date": "2016-12-11",
+  "generated_utc": "2026-12-12T16:52:44Z",
+  "start_date": "2016-12-12",
   "indicators": {
     "IG_OAS": {
       "error": "'numpy.datetime64' object has no attribute 'date'"
